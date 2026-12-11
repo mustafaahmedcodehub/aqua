@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coach Details - AquaWave Swimming Academy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-water fa-2x" style="color:#0096c7;"></i><div>AquaWave <span>Swimming Academy</span></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="programs.html">Programs</a></li>
+      <li><a href="coaches.html" class="active">Coaches</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn-dark"><i class="fa-solid fa-paper-plane"></i> Contact Us</a>
+
+  </nav>
+
+  <section class="hero-details">
+    <div class="container">
+      <a href="coaches.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Coaches</a>
+      <h1>Coach Details</h1>
+      <p>Get to know our professional coach</p>
+    </div>
+    <div class="wave-bottom"><svg viewBox="0 0 1440 90" fill="#ffffff"><path d="M0,40 C360,100 1080,-20 1440,50 L1440,90 L0,90 Z"></path></svg></div>
+  </section>
+
+  <section class="container">
+    <div class="coach-profile-top">
+      <img src="images/coach2.jpg" alt="Ahmed Mohamed" class="coach-main-photo" />
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <h2 id="name">Ahmed Mohamed</h2>
+            <p id="position" style="color:var(--accent-blue); font-weight:600;">Head Coach</p>
+          </div>
+          <!-- <div style="color:#f59e0b; font-weight:600;">★★★★★ <span style="color:var(--text-gray);">5.0 (120 Reviews)</span></div> -->
+        </div>
+        <p id="description" style="margin-top:14px; color:var(--text-gray);">Ahmed Mohamed is a professional swimming coach with over 8 years of experience in teaching and training swimmers of all levels.</p>
+      </div>
+    </div>
+
+    <div class="coach-highlights">
+      <div><i class="fa-solid fa-trophy" style="color:#0096c7; font-size:1.6rem;"></i><h3 id="years-Experience">8+</h3><p >Years Experience</p></div>
+      <div><i class="fa-solid fa-person-swimming" style="color:#0096c7; font-size:1.6rem;"></i><h3 id="students-Trained">500+</h3><p>Students Trained</p></div>
+      <div><i class="fa-solid fa-award" style="color:#0096c7; font-size:1.6rem;"></i><h3 id="certified">Certified</h3 ><p >Coach</p></div>
+      <div><i class="fa-solid fa-users" style="color:#0096c7; font-size:1.6rem;"></i><h3>Specialist</h3><p id="level">All Levels</p></div>
+    </div>
+
+    <div class="two-col-cards">
+      <div class="info-card" style="align-items:flex-start; flex-direction:column;">
+        <h3>Certifications</h3>
+        <ul id="certifications-list" class="check-list">
+          <!-- <li><i class="fa-solid fa-circle-check"></i> International Swimming Coach Certification (FINA)</li>
+          <li><i class="fa-solid fa-circle-check"></i> Life Saving &amp; First Aid Certificate</li>
+          <li><i class="fa-solid fa-circle-check"></i> Sports Training Diploma</li> -->
+        </ul>
+      </div>
+      <div class="info-card" style="align-items:flex-start; flex-direction:column;">
+        <h3>Specialties</h3>
+        <ul id="Specialties-list" class="check-list">
+          <!-- <li><i class="fa-solid fa-circle-check"></i> Kids Swimming</li>
+          <li><i class="fa-solid fa-circle-check"></i> Competitive Swimming</li>
+          <li><i class="fa-solid fa-circle-check"></i> Training &amp; Technique Development</li>
+          <li><i class="fa-solid fa-circle-check"></i> Water Safety</li> -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-header"><span class="line"></span><h2>Programs He Trains</h2><span class="line"></span></div>
+    <div class="trained-programs-grid">
+      <!-- <div><img src="images/kid-swimming.jpg" alt="Kids Swimming" /><h4>Kids Swimming</h4></div>
+      <div><img src="images/hero-kids.jpg" alt="Advanced Swimming" /><h4>Advanced Swimming</h4></div>
+      <div><img src="images/pool.jpg" alt="Water Fitness" /><h4>Water Fitness</h4></div>
+      <div><img src="images/hero-about.jpg" alt="Baby Swimming" /><h4>Baby Swimming</h4></div> -->
+    </div>
+
+    <div class="two-col-cards">
+      <div class="info-card" style="justify-content:space-between; flex-wrap:wrap;">
+        <div><h4>Training Schedule</h4><p ><span id="schedule-day">Saturday - Thursday</span><br /> <span id="schedule-time">From 8:00 AM to 8:00 PM</span></p></div>
+        <a href="contact.html" class="btn-dark"><i class="fa-regular fa-calendar"></i> Book a Session</a>
+      </div>
+      <div class="info-card">
+        <div><p id="qoute" style="font-style:italic;">"Swimming is not just a sport... It's a skill for life."</p ><small id="qoute-name" style="color:var(--text-gray);">— Ahmed Mohamed</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-flex">
+      <div><h2>Ready to Start Your Swimming Journey?</h2><p>Join AquaWave Academy today!</p></div>
+      <a href="contact.html" class="btn-white"><i class="fa-solid fa-paper-plane"></i> Contact Us</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="logo" style="color:#fff;"><i class="fa-solid fa-water fa-2x" style="color:#00b4d8;"></i><div>AquaWave <span style="color:#cbd5e1;">Swimming Academy</span></div></div>
+        <div class="footer-links">
+          <a href="index.html">Home</a> | <a href="about.html">About</a> | <a href="programs.html">Programs</a> | <a href="coaches.html">Coaches</a> | <a href="gallery.html">Gallery</a> | <a href="contact.html">Contact</a>
+        </div>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <div><i class="fa-solid fa-location-dot" style="color:#00b4d8;"></i> 123 Swimming St, Cairo, Egypt</div>
+      </div>
+      <p class="copyright">© 2025 AquaWave Swimming Academy. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <script type="module" src="coach-details.js"></script>
+</body>
+</html>
